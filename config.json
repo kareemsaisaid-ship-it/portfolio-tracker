@@ -1,0 +1,6 @@
+{
+  "symbols": ["AAPL", "MSFT", "NVDA"],
+  "portfolio_file": "portfolio.md",
+  "shares_file": "shares.json",
+  "log_file": "update_log.txt"
+}
